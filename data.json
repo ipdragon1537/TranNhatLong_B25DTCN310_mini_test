@@ -1,0 +1,38 @@
+[
+    {
+        "student_id": "SV001",
+        "name": "Nguyen Van A",
+        "math": 8.5,
+        "physics": 7.5,
+        "chemistry": 9.0,
+        "average": 8.33,
+        "classification": "Gioi"
+    },
+    {
+        "student_id": "SV002",
+        "name": "Tran Thi B",
+        "math": 6.5,
+        "physics": 7.0,
+        "chemistry": 6.0,
+        "average": 6.5,
+        "classification": "Trung Binh"
+    },
+    {
+        "student_id": "SV003",
+        "name": "Le Van C",
+        "math": 4.0,
+        "physics": 5.0,
+        "chemistry": 4.5,
+        "average": 4.5,
+        "classification": "Yeu"
+    },
+    {
+        "student_id": "SV004",
+        "name": "Lam Tung Duong",
+        "math": 8.0,
+        "physics": 7.0,
+        "chemistry": 8.5,
+        "average": 7.83,
+        "classification": "Kha"
+    }
+]
